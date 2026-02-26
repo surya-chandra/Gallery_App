@@ -1,0 +1,23 @@
+/* Write your code here. */
+.thumbnail-item {
+  margin-right: 12px;
+  margin-bottom: 12px;
+}
+
+.thumbnail-btn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+.thumbnail-image {
+  width: 70px;
+  height: 70px;
+  border-radius: 6px;
+  opacity: 0.5;
+}
+
+.active-thumbnail {
+  opacity: 1;
+}
